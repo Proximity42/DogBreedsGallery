@@ -11,6 +11,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.dogbreedsgallery.data.model.BreedEntity
+import com.example.dogbreedsgallery.ui.components.BreedCard
 import com.example.dogbreedsgallery.ui.theme.DogBreedsGalleryTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,9 +22,20 @@ class MainActivity : ComponentActivity() {
         setContent {
             DogBreedsGalleryTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
+                    BreedCard(
+                        breed = BreedEntity(
+                            id=1,
+                            name="Порода 1",
+                            temperament="Темперамент 1",
+                            origin="",
+                            lifeSpan="",
+                            description="",
+                            imageUrl="",
+                            isFavorite=false
+                        ),
+                        onClick = {},
+                        onFavoriteClick = {},
+                        Modifier.padding(innerPadding)
                     )
                 }
             }
@@ -30,18 +43,9 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
     DogBreedsGalleryTheme {
-        Greeting("Android")
     }
 }
