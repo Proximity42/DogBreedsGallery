@@ -47,7 +47,9 @@ dependencies {
     implementation(libs.androidx.room3.common)
     implementation(libs.androidx.room3.runtime)
     implementation(libs.converter.moshi)
+    implementation(libs.logging.interceptor)
     implementation(libs.moshi.kotlin)
+    implementation(libs.okhttp)
     implementation(libs.retrofit)
 
     testImplementation(libs.junit)

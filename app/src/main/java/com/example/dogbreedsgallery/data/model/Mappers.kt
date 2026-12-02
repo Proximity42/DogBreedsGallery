@@ -1,6 +1,6 @@
 package com.example.dogbreedsgallery.data.model
 
-fun BreedDto.ToEntity(existingFavorite: Boolean = false): BreedEntity {
+fun BreedDto.toEntity(existingFavorite: Boolean = false): BreedEntity {
     return BreedEntity(
         id = id,
         name = name,
