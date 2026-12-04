@@ -66,6 +66,7 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.room3.common)
     implementation(libs.androidx.room3.runtime)
+    implementation(libs.androidx.ui)
     implementation(libs.coil.compose)
     implementation(libs.converter.moshi)
     implementation(libs.logging.interceptor)
